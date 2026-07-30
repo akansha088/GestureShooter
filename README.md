@@ -190,7 +190,7 @@ screenshots/
 **Akansha Yelle**
 
 - GitHub: https://github.com/akansha088
-- LinkedIn: https://www.linkedin.com/in/akansha-yelle
+- LinkedIn: https://www.linkedin.com/in/akansha-yelle-86a340292/
 
 ---
 
